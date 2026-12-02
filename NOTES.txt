@@ -45,3 +45,20 @@ From this folder run:
 
 then open http://localhost:8000 in a browser. Three.js loads from a CDN,
 so you need an internet connection.
+
+Sprint 2
+--------
+
+Story 20 - Guess bonus letters
+  bonus-picks.js: chooseBonusLetters() puts a form in #bonus-letters and
+    asks the winner for three consonants and one vowel, typed as four
+    letters. checkPicks() makes sure they are four different letters,
+    exactly one of them a vowel, and none of them already given (R, S, T,
+    L, N, E). The letters are then revealed and marked as used.
+
+Story 23 - Determine bonus correctness
+  bonus-result.js: checkBonusAnswer() reuses isCorrectSolution() from
+    board.js. A wrong answer shows a message and the winner can keep
+    guessing while time is left. finishBonusRound() reveals the answer,
+    adds the prize to the winner's bank only once if they solved it, and
+    shows their final winnings.
