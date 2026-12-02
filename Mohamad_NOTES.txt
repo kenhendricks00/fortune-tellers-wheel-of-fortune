@@ -38,3 +38,32 @@ Note
 ----
 The code for these stories was first added to main as part of Trajan's
 Sprint 1 commit. This commit adds my notes so my stories are on file.
+
+Sprint 2
+--------
+
+Story 13 - Control rounds
+  game.js: the game has four rounds (ROUND_COUNT). playTossUp() plays a
+    toss-up before every round, worth $1000 times the round number. The
+    toss-up winner starts the round. If nobody solves it, Player 1 starts
+    round 1, Player 2 starts round 2, and so on. waitForNext() shows the
+    next button (Start Round, Next Toss-Up, Final Results).
+  players.js: players is exported and setCurrentPlayer() sets whose turn
+    it is.
+
+Story 15 - Determine winner
+  game.js: finishGame() runs after round 4. The player with the most
+    banked money wins. A tie for first is broken with a toss-up between
+    only the tied players. Once the winner is decided, every other
+    player gets a flat $1000 consolation (CONSOLATION_PRIZE), then the
+    winner goes to the bonus round.
+  players.js: playersWithTopBank() returns everyone tied for first.
+    payConsolation() stores the consolation in its own consolation
+    field, not in the bank, so the winner can never be tied or passed.
+    renderPlayers() shows it as a "Consolation: $1000" line under each
+    non-winner's name.
+
+Story 19 - Display normal bonus letters
+  rstlne.js: revealStartingLetters() reuses revealLetter() from board.js
+    to show every R, S, T, L, N and E in the bonus puzzle, and marks them
+    on the used letters board.
