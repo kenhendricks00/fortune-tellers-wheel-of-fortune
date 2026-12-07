@@ -133,18 +133,18 @@ That covers all 48 Sprint 1 points.
 
 ## Sprint 2 stories
 
-Status as of December 1, 2026, following the Sprint 2 plan (Fortune_Tellers_Sprint2_Plan v2.xlsx). All 10 Sprint 2 stories work in the full team build. Kenneth's stories are on GitHub in the `kenneth-sprint2` branch, and Mohamad and Trajan are pushing their own stories.
+Status as of December 7, 2026, following the Sprint 2 plan (Fortune_Tellers_Sprint2_Plan v2.xlsx). All 10 Sprint 2 stories work in the full team build. The table below shows which stories are on GitHub main, on a feature branch, or still local.
 
 | Story | Title | Owner | Points | Status |
 | ---: | --- | --- | ---: | --- |
 | 1 | Display ads | Kenneth Hendricks | 3 | Not in Sprint 2 (stretch work) |
-| 13 | Control rounds | Mohamad Ghazia | 8 | Complete (local, not on GitHub yet) |
+| 13 | Control rounds | Mohamad Ghazia | 8 | Complete (on GitHub main) |
 | 14 | Toss up with timer | Kenneth Hendricks | 8 | Complete (on GitHub, kenneth-sprint2 branch) |
-| 15 | Determine winner | Mohamad Ghazia | 5 | Complete (local, not on GitHub yet) |
+| 15 | Determine winner | Mohamad Ghazia | 5 | Complete (on GitHub main) |
 | 16 | Choose bonus clue category | Kenneth Hendricks | 2 | Complete (on GitHub, kenneth-sprint2 branch) |
 | 17 | Determine bonus prize | Kenneth Hendricks | 2 | Complete (on GitHub, kenneth-sprint2 branch) |
 | 18 | Choose bonus clue | Kenneth Hendricks | 2 | Complete (on GitHub, kenneth-sprint2 branch) |
-| 19 | Display normal bonus letters | Mohamad Ghazia | 1 | Complete (local, not on GitHub yet) |
+| 19 | Display normal bonus letters | Mohamad Ghazia | 1 | Complete (on GitHub main) |
 | 20 | Guess bonus letters | Trajan Womack | 3 | Complete (local, not on GitHub yet) |
 | 21 | Control bonus guessing | Kenneth Hendricks | 3 | Complete (on GitHub, kenneth-sprint2 branch) |
 | 22 | Oral guessing | Trajan Womack | 13 | Not in Sprint 2 (stretch work) |
