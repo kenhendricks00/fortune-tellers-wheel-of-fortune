@@ -72,9 +72,21 @@ export function revealAll() {
   letterTiles.forEach(flip);
 }
 
+function isHidden(tile) {
+  return tile.element.classList.contains('hidden-letter');
+}
+
+// Turns over one random hidden tile, for toss-ups. Returns false once every letter is showing.
+export function revealRandomLetter() {
+  const hiddenTiles = letterTiles.filter(isHidden);
+  if (hiddenTiles.length === 0) return false;
+  flip(hiddenTiles[Math.floor(Math.random() * hiddenTiles.length)]);
+  return true;
+}
+
 // True while at least one vowel in the puzzle is still hidden.
 export function hasHiddenVowels() {
-  return letterTiles.some((tile) => 'AEIOU'.includes(tile.char) && tile.element.classList.contains('hidden-letter'));
+  return letterTiles.some((tile) => 'AEIOU'.includes(tile.char) && isHidden(tile));
 }
 
 function lettersOnly(text) {
